@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopFX Exclusive Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #ef4444;
+            --red-gradient: linear-gradient(135deg, #ef4444, #dc2626, #991b1b);
+            --glass: rgba(255, 255, 255, 0.85);
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            background-color: #f0f4f8;
+            background-image: 
+                linear-gradient(rgba(240, 244, 248, 0.9), rgba(240, 244, 248, 0.9)),
+                url('https://www.shutterstock.com/shutterstock/photos/1725232870/display_1500/stock-vector-abstract-financial-chart-with-candlestick-graph-in-stock-market-on-white-color-background-1725232870.vstatic');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #1e293b;
+        }
+
+        /* تأثير الـ $ */
+        .magic-dollar {
+            position: absolute;
+            font-size: 30px;
+            font-weight: 900;
+            color: var(--primary-red);
+            pointer-events: none;
+            animation: moveUp 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+            z-index: 10000;
+        }
+
+        @keyframes moveUp {
+            0% { transform: translateY(0) scale(0.5) rotate(0deg); opacity: 0; }
+            20% { opacity: 1; transform: scale(1.2); }
+            100% { transform: translateY(-150px) scale(1) rotate(360deg); opacity: 0; }
+        }
+
+        header {
+            background: white;
+            padding: 10px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 1000;
+        }
+
+        .top-logo {
+            font-size: 2rem; font-weight: 900; 
+            color: var(--primary-red);
+            text-decoration: none;
+        }
+
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+
+        .hero-box {
+            background: var(--glass);
+            padding: 60px 40px;
+            border-radius: 50px;
+            text-align: center;
+            margin-top: 40px;
+            border: 2px solid white;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+            backdrop-filter: blur(10px);
+        }
+
+        .badge-red {
+            background: var(--red-gradient);
+            color: white;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: 900;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        h1 { font-size: 2.8rem; margin-bottom: 20px; color: #0f172a; }
+
+        .btn-shine {
+            background: var(--red-gradient);
+            color: white;
+            padding: 20px 50px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 1.3rem;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(239, 68, 68, 0.4);
+        }
+
+        .bonus-card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+
+        /* تنسيق الفيديو الجديد لضمان ظهور الصور */
+        .video-box {
+            background: #000;
+            border-radius: 30px;
+            overflow: hidden;
+            border: 5px solid white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .video-box img {
+            width: 100%;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .video-box:hover img { opacity: 0.8; transform: scale(1.02); }
+
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70px;
+            height: 70px;
+            background: var(--primary-red);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        .play-icon::after {
+            content: "";
+            border-style: solid;
+            border-width: 15px 0 15px 25px;
+            border-color: transparent transparent transparent white;
+            margin-left: 5px;
+        }
+
+        footer { text-align: center; padding: 60px 20px; background: white; margin-top: 80px; }
+
+        .tg-btn-fix {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #229ED9;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body onclick="spawnDollar(event)">
+
+<header>
+    <a href="https://signup.topfx.com.sc/Registration/Main/Account?dest=live&isSpecAts=true&camp=10777" class="top-logo">TopFX</a>
+    <div style="font-weight: bold; color: #64748b;">وكالة النخبة الحصرية</div>
+</header>
+
+<div class="container">
+    <section class="hero-box">
+        <div class="badge-red">الوسيط الأفضل لعام 2023 - 2026 ⭐</div>
+        <h1>احصل على سيولة RAW مباشرة</h1>
+        <p>تداول مع TopFX من خلال وكالتنا واستمتع بأقل سبريد في السوق مع نظام تنفيذ A-Book حقيقي وبونص حصري لعملائنا.</p>
+        <a href="https://signup.topfx.com.sc/Registration/Main/Account?dest=live&isSpecAts=true&camp=10777" class="btn-shine">ابدأ التداول الحقيقي الآن</a>
+    </section>
+
+    <h2 style="text-align: center; margin: 60px 0 30px;">🎬 شروحات الفيديو (انقر للمشاهدة)</h2>
+    
+    <div class="video-box" onclick="this.innerHTML='<iframe width=\'100%\' height=\'450\' src=\'https://www.youtube.com/embed/bi68yn0auZU?autoplay=1\' frameborder=\'0\' allowfullscreen></iframe>'">
+        <img src="https://img.youtube.com/vi/bi68yn0auZU/maxresdefault.jpg" alt="طريقة التسجيل">
+        <div class="play-icon"></div>
+    </div>
+    <div style="text-align: center; font-weight: bold; margin-bottom: 40px;">فيديو 1: طريقة التسجيل في الموقع</div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+        <div>
+            <div class="video-box" onclick="this.innerHTML='<iframe width=\'100%\' height=\'250\' src=\'https://www.youtube.com/embed/XbVNn3hiNHk?autoplay=1\' frameborder=\'0\' allowfullscreen></iframe>'">
+                <img src="https://img.youtube.com/vi/XbVNn3hiNHk/hqdefault.jpg" alt="طريقة الإيداع">
+                <div class="play-icon" style="width: 50px; height: 50px;"></div>
+            </div>
+            <div style="text-align: center; font-weight: bold;">فيديو 2: طريقة الإيداع</div>
+        </div>
+
+        <div>
+            <div class="video-box" onclick="this.innerHTML='<iframe width=\'100%\' height=\'250\' src=\'https://www.youtube.com/embed/74MufVuE6ww?autoplay=1\' frameborder=\'0\' allowfullscreen></iframe>'">
+                <img src="https://img.youtube.com/vi/74MufVuE6ww/hqdefault.jpg" alt="طريقة السحب">
+                <div class="play-icon" style="width: 50px; height: 50px;"></div>
+            </div>
+            <div style="text-align: center; font-weight: bold;">فيديو 3: طريقة السحب</div>
+        </div>
+    </div>
+</div>
+
+<a href="https://t.me/nezk2d" class="tg-btn-fix">USDT شحن وسحب 📥</a>
+
+<footer>
+    <a href="https://signup.topfx.com.sc/Registration/Main/Account?dest=live&isSpecAts=true&camp=10777" class="top-logo">TopFX Agency</a>
+    <p>© جميع الحقوق محفوظة لوكالة TopFX 2026</p>
+</footer>
+
+<script>
+    function spawnDollar(e) {
+        const dollar = document.createElement('div');
+        dollar.innerHTML = '$';
+        dollar.className = 'magic-dollar';
+        dollar.style.left = e.pageX + 'px';
+        dollar.style.top = e.pageY + 'px';
+        document.body.appendChild(dollar);
+        setTimeout(() => dollar.remove(), 1500);
+    }
+</script>
+
+</body>
+</html>
